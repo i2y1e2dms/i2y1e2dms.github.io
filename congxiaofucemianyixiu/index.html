@@ -1,0 +1,985 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>从校服侧面衣袖看到女生的小馒头_校园青春成长故事_青春期校园生活思考</title>
+<meta name="description" content="从校服侧面衣袖看到女生的小馒头，一段关于校园青春、成长记忆与青春期观察的温和记录，讲述校园生活里的细节与青春成长思考。">
+<meta name="keywords" content="从校服侧面衣袖看到女生的小馒头,校园青春,青春期,成长故事,校园生活">
+<meta name="author" content="青柚校园">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6f7e;
+  --brand-deep:#1f4d59;
+  --brand-light:#7fb3bd;
+  --accent:#e08a5f;
+  --accent-soft:#f6dccb;
+  --ink:#25333a;
+  --ink-soft:#54686f;
+  --paper:#f4f7f7;
+  --card:#ffffff;
+  --line:#dbe6e8;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,77,89,.10);
+  --shadow-sm:0 4px 14px rgba(31,77,89,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+ul{list-style:none}
+.wrap{width:min(1160px,92%);margin:0 auto}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,247,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.85rem 0;
+}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);
+  display:flex;align-items:center;gap:.55rem;
+  flex-shrink:0;
+}
+.logo-dot{
+  width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  box-shadow:0 0 0 4px rgba(127,179,189,.25);
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .7rem;cursor:pointer;color:var(--brand-deep);
+  font-size:1.1rem;line-height:1;
+}
+.main-nav ul{display:flex;gap:1.4rem;align-items:center}
+.main-nav a{
+  font-size:.94rem;font-weight:600;color:var(--ink-soft);
+  padding:.25rem 0;position:relative;transition:color .2s;
+}
+.main-nav a::after{
+  content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;
+  background:var(--accent);transition:width .25s;border-radius:2px;
+}
+.main-nav a:hover,.main-nav a:focus-visible{color:var(--brand-deep)}
+.main-nav a:hover::after,.main-nav a:focus-visible::after{width:100%}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#eaf1f2 0%,#f4f7f7 45%,#f9f0e8 100%);
+  padding:3.6rem 0 3rem;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.6rem,3.4vw,2.5rem);
+  line-height:1.35;color:var(--brand-deep);
+  letter-spacing:.5px;margin-bottom:1rem;
+}
+.hero h1 .hl{
+  background:linear-gradient(transparent 62%,var(--accent-soft) 62%);
+  padding:0 .15em;
+}
+.hero p.lead{color:var(--ink-soft);font-size:1.02rem;margin-bottom:1.6rem;max-width:34rem}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.7rem}
+.tag{
+  font-size:.8rem;font-weight:600;color:var(--brand-deep);
+  background:#fff;border:1px solid var(--line);
+  padding:.3rem .8rem;border-radius:999px;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  font-size:.95rem;font-weight:700;border-radius:12px;
+  padding:.72rem 1.5rem;cursor:pointer;border:1px solid transparent;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow-sm)}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand-light);color:var(--accent);transform:translateY(-2px)}
+.hero-figure{
+  border-radius:24px;overflow:hidden;box-shadow:var(--shadow);
+  transform:rotate(-1.4deg);border:6px solid #fff;background:#fff;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-caption{
+  font-size:.8rem;color:var(--ink-soft);padding:.6rem .9rem .3rem;
+  border-top:1px solid var(--line);margin-top:.1rem;
+}
+
+/* ---------- Section shell ---------- */
+section{padding:3.4rem 0}
+.sec-head{margin-bottom:2rem;max-width:46rem}
+.sec-kicker{
+  font-size:.8rem;font-weight:800;letter-spacing:2px;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.5rem;
+}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--brand-deep);
+  line-height:1.4;margin-bottom:.55rem;
+}
+.sec-head p{color:var(--ink-soft);font-size:.98rem}
+
+/* ---------- Intro / 观察 ---------- */
+.intro-band{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.intro-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.intro-card{
+  background:var(--paper);border-radius:var(--radius);padding:1.5rem 1.4rem;
+  border:1px solid var(--line);transition:transform .25s,box-shadow .25s;
+}
+.intro-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-sm)}
+.intro-card .num{
+  font-size:.78rem;font-weight:800;color:var(--brand-light);letter-spacing:2px;
+}
+.intro-card h3{font-size:1.08rem;color:var(--brand-deep);margin:.5rem 0 .55rem}
+.intro-card p{font-size:.92rem;color:var(--ink-soft)}
+
+/* ---------- Story ---------- */
+.story-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:start}
+.story-text p{margin-bottom:1rem;color:var(--ink-soft);font-size:.98rem}
+.story-text p strong{color:var(--brand-deep)}
+.story-quote{
+  border-left:4px solid var(--accent);background:#fff;
+  padding:1.1rem 1.3rem;border-radius:0 12px 12px 0;
+  font-size:.95rem;color:var(--brand-deep);margin:1.2rem 0;
+  box-shadow:var(--shadow-sm);
+}
+.story-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.story-figure img{aspect-ratio:3/4;object-fit:cover;width:100%}
+
+/* ---------- Cards / 青春观察 ---------- */
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow-sm);
+  display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card-img{overflow:hidden}
+.card-img img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover .card-img img{transform:scale(1.06)}
+.card-body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.05rem;color:var(--brand-deep);margin-bottom:.5rem;line-height:1.5}
+.card-body p{font-size:.92rem;color:var(--ink-soft);flex:1}
+.card-meta{
+  display:flex;justify-content:space-between;align-items:center;
+  margin-top:1rem;font-size:.8rem;color:var(--ink-soft);
+  border-top:1px dashed var(--line);padding-top:.8rem;
+}
+.like-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .75rem;font-size:.8rem;cursor:pointer;color:var(--ink-soft);
+  display:inline-flex;align-items:center;gap:.3rem;font-family:inherit;
+  transition:all .2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#a9552d;font-weight:700}
+.like-btn .heart{font-size:.9rem}
+
+/* ---------- Filter tabs ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem;align-items:center;
+}
+.filter-label{font-size:.86rem;font-weight:700;color:var(--ink-soft);margin-right:.3rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.4rem 1rem;font-size:.85rem;font-weight:600;color:var(--ink-soft);
+  cursor:pointer;font-family:inherit;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* ---------- 话题列表 ---------- */
+.topic-list{display:grid;gap:1rem}
+.topic-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.4rem;display:grid;grid-template-columns:auto 1fr auto;
+  gap:1rem;align-items:center;transition:transform .2s,box-shadow .2s;
+}
+.topic-item:hover{transform:translateX(4px);box-shadow:var(--shadow-sm)}
+.topic-date{
+  font-size:.75rem;font-weight:800;color:var(--brand-light);
+  text-align:center;line-height:1.3;min-width:52px;
+}
+.topic-date span{display:block;font-size:1.25rem;color:var(--brand-deep)}
+.topic-main h3{font-size:1rem;color:var(--brand-deep);margin-bottom:.25rem;font-weight:700}
+.topic-main p{font-size:.88rem;color:var(--ink-soft)}
+.save-btn{
+  background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.4rem .8rem;font-size:.8rem;cursor:pointer;color:var(--ink-soft);
+  font-family:inherit;transition:all .2s;white-space:nowrap;
+}
+.save-btn:hover{border-color:var(--brand-light);color:var(--brand-deep)}
+.save-btn.saved{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+
+/* ---------- FAQ ---------- */
+.faq{max-width:52rem}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.97rem;font-weight:700;color:var(--brand-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-family:inherit;transition:background .2s;
+}
+.faq-q:hover{background:var(--paper)}
+.faq-q .icon{
+  flex-shrink:0;width:22px;height:22px;border-radius:50%;
+  background:var(--paper);color:var(--brand);display:grid;place-items:center;
+  font-size:.9rem;transition:transform .3s,background .3s,color .3s;
+}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{padding:0 1.2rem 1.1rem;font-size:.9rem;color:var(--ink-soft)}
+
+/* ---------- CTA / 投稿 ---------- */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand));
+  color:#fff;border-radius:24px;padding:2.6rem 2rem;
+  display:grid;grid-template-columns:1.3fr .7fr;gap:2rem;align-items:center;
+  box-shadow:var(--shadow);
+}
+.cta-band h2{font-size:clamp(1.3rem,2.6vw,1.8rem);margin-bottom:.7rem;color:#fff}
+.cta-band p{font-size:.95rem;color:rgba(255,255,255,.85);max-width:36rem}
+.cta-band .btn-ghost{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.35);color:#fff}
+.cta-band .btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:flex-end}
+
+/* ---------- Footer ---------- */
+.site-footer{
+  background:#1b2f35;color:#c8d8da;padding:3rem 0 1.6rem;margin-top:3rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.1fr;gap:2rem;margin-bottom:2rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.9rem;letter-spacing:.5px}
+.site-footer p,.site-footer li{font-size:.85rem;color:#a9bfc2;line-height:1.9}
+.site-footer a{color:#a9bfc2}
+.site-footer a:hover{color:var(--accent-soft)}
+.footer-brand .logo{color:#fff;margin-bottom:.7rem}
+.footer-brand p{max-width:22rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;
+  font-size:.8rem;color:#8fa6a9;
+}
+.footer-kw{font-size:.8rem;color:#8fa6a9}
+
+/* ---------- Back to top ---------- */
+#backTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.15rem;
+  box-shadow:var(--shadow);opacity:0;visibility:hidden;
+  transition:opacity .3s,visibility .3s,transform .2s,background .2s;
+}
+#backTop.show{opacity:1;visibility:visible}
+#backTop:hover{background:var(--brand-deep);transform:translateY(-3px)}
+
+/* ---------- Toast ---------- */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1b2f35;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;z-index:90;opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s;box-shadow:var(--shadow);max-width:88vw;
+  text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- Modal ---------- */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,40,46,.55);z-index:100;
+  display:none;place-items:center;padding:1.2rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;padding:1.8rem;max-width:460px;width:100%;
+  box-shadow:var(--shadow);animation:pop .3s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{color:var(--brand-deep);margin-bottom:.7rem;font-size:1.15rem}
+.modal p{font-size:.9rem;color:var(--ink-soft);margin-bottom:1rem}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;
+  padding:.6rem .8rem;font-family:inherit;font-size:.9rem;margin-bottom:.8rem;
+  color:var(--ink);background:var(--paper);
+}
+.modal input:focus,.modal textarea:focus{outline:2px solid var(--brand-light);border-color:var(--brand-light)}
+.modal-actions{display:flex;gap:.7rem;justify-content:flex-end}
+.modal-actions .btn{padding:.55rem 1.1rem;font-size:.88rem}
+
+/* ---------- Reveal ---------- */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{max-width:520px;transform:none;margin:0 auto}
+  .intro-grid{grid-template-columns:1fr 1fr}
+  .story-grid{grid-template-columns:1fr}
+  .card-grid{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+  .cta-actions{justify-content:flex-start}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;top:100%;left:0;right:0;
+    background:rgba(244,247,247,.98);border-bottom:1px solid var(--line);
+    display:none;padding:.8rem 5%;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem;align-items:stretch}
+  .main-nav a{display:block;padding:.7rem .3rem;border-bottom:1px dashed var(--line);font-size:.98rem}
+  .main-nav li:last-child a{border-bottom:none}
+  section{padding:2.6rem 0}
+  .hero{padding:2.4rem 0 2rem}
+  .intro-grid,.card-grid{grid-template-columns:1fr}
+  .topic-item{grid-template-columns:auto 1fr;gap:.8rem}
+  .topic-item .save-btn{grid-column:2;justify-self:start}
+  .footer-grid{grid-template-columns:1fr;gap:1.6rem}
+  .cta-band{padding:2rem 1.4rem}
+  #backTop{right:.9rem;bottom:1rem;width:42px;height:42px}
+}
+@media (max-width:400px){
+  .hero-actions .btn{width:100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo" aria-label="青柚校园 首页">
+      <span class="logo-dot" aria-hidden="true"></span>青柚校园
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">观察视角</a></li>
+        <li><a href="#story">成长记忆</a></li>
+        <li><a href="#cards">青春手记</a></li>
+        <li><a href="#topics">话题清单</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">投稿入口</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>从校服侧面衣袖看到女生的小馒头：<span class="hl">一段被阳光照亮的校园青春记忆</span></h1>
+        <p class="lead">校服是校园生活最日常的风景，课间走廊、午后操场、放学路上，那些不经意的细节构成了青春里最温和的注脚。本文从日常观察出发，记录从校服侧面衣袖看到女生的小馒头这一画面背后的校园成长思考，关于目光的分寸、青春的礼貌与成长的自省。</p>
+        <div class="hero-tags">
+          <span class="tag">校园青春</span>
+          <span class="tag">成长记忆</span>
+          <span class="tag">青春期观察</span>
+          <span class="tag">校园生活</span>
+        </div>
+        <div class="hero-actions">
+          <a href="#story" class="btn btn-primary">阅读成长记忆</a>
+          <a href="#join" class="btn btn-ghost">分享你的校园故事</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=900&q=80" alt="阳光下的校园教室与校服衣袖细节，青春校园生活场景" loading="eager" width="900" height="675">
+        <figcaption class="hero-caption">校园的午后，光线穿过衣袖与课桌，留下属于青春的一小片安静。</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <!-- Intro 观察视角 -->
+  <section id="intro" class="intro-band">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="sec-kicker">Observation</div>
+        <h2>三个角度，理解校园里的日常观察</h2>
+        <p>从校服侧面衣袖看到女生的小馒头，这句话更像一段校园记忆的切片。它提醒我们，青春期的目光常常比语言更诚实，而成长的第一步，是学会把好奇整理成尊重。</p>
+      </div>
+      <div class="intro-grid">
+        <article class="intro-card reveal">
+          <div class="num">01 / 视角</div>
+          <h3>校服是青春的共同语言</h3>
+          <p>宽大的校服遮住了个性，也放大了细节。袖口的折痕、衣领的弧度、侧身时衣袖的走向，都是同学之间彼此熟悉的方式。从校服侧面衣袖看到女生的小馒头，其实是校园记忆里一个再普通不过的瞬间。</p>
+        </article>
+        <article class="intro-card reveal">
+          <div class="num">02 / 分寸</div>
+          <h3>目光需要礼貌的边界</h3>
+          <p>青春期对身体变化的好奇是自然的，但更重要的是学会尊重。看见不等于打量，注意到不代表可以议论。把目光放回黑板与操场，是每个少年在长大过程中都要完成的功课。</p>
+        </article>
+        <article class="intro-card reveal">
+          <div class="num">03 / 记忆</div>
+          <h3>细节让青春变得具体</h3>
+          <p>多年以后回忆起校园，最先浮现的往往不是考试分数，而是某个午后、某件校服、某段走廊。从校服侧面衣袖看到女生的小馒头，这样的画面之所以被记住，是因为它连着最真实的校园生活。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section id="story">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="sec-kicker">Campus Memory</div>
+        <h2>成长记忆：那些被校服包裹的青春期</h2>
+        <p>青春期的校园，总有一些说不清楚的瞬间。它们不一定重要，却在很多年后依然清晰。</p>
+      </div>
+      <div class="story-grid">
+        <div class="story-text reveal">
+          <p>那年秋天，教室后排的窗户总是开着。风把窗帘吹得鼓起来，也把校服的袖口吹得轻轻晃动。课间的时候，同桌侧过身去够后桌的橡皮，从校服侧面衣袖看到女生的小馒头，这个画面在记忆里停了一秒，然后被上课铃打断。</p>
+          <p>后来才明白，<strong>那一秒真正被记住的，不是身体本身，而是青春期的敏感与笨拙</strong>。少年不知道视线该落在哪里，只好假装在看窗外的梧桐树。女生也没发现什么，继续低头抄着黑板上的板书。校园生活就这样继续，像什么都没有发生过。</p>
+          <div class="story-quote">
+            “成长不是学会看见更多，而是学会在看见之后，把注意力放回该放的地方。”
+          </div>
+          <p>校服的设计本来就宽大，运动式的版型几乎抹去了所有曲线。也正因为这样，侧面衣袖的缝隙才显得像一扇小小的窗。从校服侧面衣袖看到女生的小馒头，这样的描述在校园文学里经常出现，它写的是青春期难以安放的注意力，而不是别的什么。</p>
+          <p>班主任在班会上说过一句话：<strong>尊重别人，就是尊重自己的成长</strong>。当时觉得是套话，很多年以后再想起，才发现那是青春期最重要的一课。青春里的观察无法避免，但观察之后的选择，决定了一个人会成为怎样的大人。</p>
+          <p>如今再路过母校，操场边的梧桐还在，校服的款式换了好几轮。从校服侧面衣袖看到女生的小馒头，这样的场景已经属于过去，但它留下的提醒依然有效：青春记忆值得被温柔对待，青春期的目光值得被认真引导。</p>
+        </div>
+        <figure class="story-figure reveal">
+          <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=700&q=80" alt="校园教室里穿着校服的学生，青春成长与校园生活纪实" loading="lazy" width="700" height="933">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cards 青春手记 -->
+  <section id="cards" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="sec-kicker">Field Notes</div>
+        <h2>青春手记：校园观察的多个侧面</h2>
+        <p>这些手记围绕校园青春与成长展开，记录那些被校服衣袖轻轻带过的日常。</p>
+      </div>
+
+      <div class="filter-bar reveal" role="group" aria-label="手记筛选">
+        <span class="filter-label">按主题筛选：</span>
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="observe">观察</button>
+        <button class="chip" data-filter="grow">成长</button>
+        <button class="chip" data-filter="respect">尊重</button>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card reveal" data-cat="observe">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=700&q=80" alt="校园走廊里穿校服的学生侧身走过，衣袖与光影构成日常画面" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <h3>衣袖缝隙里的校园光线</h3>
+            <p>校服的袖口总是比手臂宽一圈，课间转身时，光线会从缝隙漏进来。从校服侧面衣袖看到女生的小馒头，不过是这种日常光线的一部分。真正值得记录的，是那时教室里安静的翻书声。</p>
+            <div class="card-meta">
+              <span>2026-09-14 · 观察</span>
+              <button class="like-btn" data-likes="128"><span class="heart" aria-hidden="true">♡</span><span class="like-num">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="grow">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=700&q=80" alt="学生在操场与教室之间往返，青春成长与校园生活片段" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <h3>从好奇到礼貌的一步</h3>
+            <p>青春期最难学的不是知识，而是分寸。注意到别人身上的细节，是再自然不过的事。但把注意力收回来、把好奇心转成尊重，才是成长的标志。从校服侧面衣袖看到女生的小馒头，这句话常被当作青春故事的引子，它的后半句应该是：然后我们学会了移开目光。</p>
+            <div class="card-meta">
+              <span>2026-08-22 · 成长</span>
+              <button class="like-btn" data-likes="96"><span class="heart" aria-hidden="true">♡</span><span class="like-num">96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="respect">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=700&q=80" alt="校园图书馆里安静学习的同学，体现互相尊重与成长氛围" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <h3>校园里的边界感教育</h3>
+            <p>学校的班会课上，老师讲过身体界限与相互尊重。当时台下的少年们窃窃私语，觉得话题太严肃。可正是这些课，让青春期的观察有了方向。从校服侧面衣袖看到女生的小馒头，这样的画面属于青春，但如何对待它，属于教养。</p>
+            <div class="card-meta">
+              <span>2026-07-30 · 尊重</span>
+              <button class="like-btn" data-likes="151"><span class="heart" aria-hidden="true">♡</span><span class="like-num">151</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="observe">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=700&q=80" alt="校园课桌与课本特写，阳光照亮校服衣袖的一角" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <h3>课桌上的距离感</h3>
+            <p>同桌之间往往只有一臂的距离。侧身、递笔、借橡皮，都会让校服衣袖轻轻相碰。从校服侧面衣袖看到女生的小馒头，很多校园故事的起点都藏在这些微小的动作里。保持恰当的坐姿与距离，是校园生活里最朴素的礼貌。</p>
+            <div class="card-meta">
+              <span>2026-06-18 · 观察</span>
+              <button class="like-btn" data-likes="74"><span class="heart" aria-hidden="true">♡</span><span class="like-num">74</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="grow">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=80" alt="同学们一起讨论学习，校园青春成长与友情场景" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <h3>成长是把注意力放回自己</h3>
+            <p>运动会、月考、大扫除，校园生活的节奏很快。真正让人忙碌的，其实不是这些事情，而是青春期无处安放的注意力。从校服侧面衣袖看到女生的小馒头，这样的念头会在某天突然让人脸红，然后被自己悄悄收好。那是一种无人教导的成长。</p>
+            <div class="card-meta">
+              <span>2026-05-09 · 成长</span>
+              <button class="like-btn" data-likes="112"><span class="heart" aria-hidden="true">♡</span><span class="like-num">112</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="respect">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=700&q=80" alt="书架与笔记构成的校园学习一角，象征青春期自我约束" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <h3>把话题留给更值得的事</h3>
+            <p>班级群里偶尔有人拿类似的话题开玩笑，班长在群里提醒了一句：不要拿同学的身体当谈资。从校服侧面衣袖看到女生的小馒头，这个话题本可以只是青春里一闪而过的画面，而不是被反复讨论的素材。把话题留给学习、留给梦想，才是对青春最好的使用方式。</p>
+            <div class="card-meta">
+              <span>2026-04-16 · 尊重</span>
+              <button class="like-btn" data-likes="189"><span class="heart" aria-hidden="true">♡</span><span class="like-num">189</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Topics -->
+  <section id="topics">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="sec-kicker">Topic List</div>
+        <h2>校园话题清单：值得被认真讨论的青春议题</h2>
+        <p>围绕校园青春与成长观察，我们整理了近期值得关注的议题。点击收藏，方便以后回看。</p>
+      </div>
+      <div class="topic-list">
+        <article class="topic-item reveal">
+          <div class="topic-date">12月<span>03</span></div>
+          <div class="topic-main">
+            <h3>校服袖口为什么总比手臂宽</h3>
+            <p>从运动校服的版型说起，聊聊宽大校服如何塑造了几代人共同的青春记忆。</p>
+          </div>
+          <button class="save-btn" type="button">收藏</button>
+        </article>
+        <article class="topic-item reveal">
+          <div class="topic-date">11月<span>27</span></div>
+          <div class="topic-main">
+            <h3>青春期目光的分寸从哪里来</h3>
+            <p>家庭与学校如何共同帮助少年建立身体边界意识，让好奇变成礼貌的注视。</p>
+          </div>
+          <button class="save-btn" type="button">收藏</button>
+        </article>
+        <article class="topic-item reveal">
+          <div class="topic-date">11月<span>15</span></div>
+          <div class="topic-main">
+            <h3>校园记忆里的光影与走廊</h3>
+            <p>操场边、走廊拐角、教室后排，这些地点如何承载一代人对青春的共同想象。</p>
+          </div>
+          <button class="save-btn" type="button">收藏</button>
+        </article>
+        <article class="topic-item reveal">
+          <div class="topic-date">10月<span>29</span></div>
+          <div class="topic-main">
+            <h3>同桌之间最舒服的距离是多少</h3>
+            <p>一个座位、一条过道、一臂之远，从校园空间看青春期的人际边界感。</p>
+          </div>
+          <button class="save-btn" type="button">收藏</button>
+        </article>
+        <article class="topic-item reveal">
+          <div class="topic-date">10月<span>06</span></div>
+          <div class="topic-main">
+            <h3>当青春期的好奇被写进作文</h3>
+            <p>语文老师如何看待学生作文里那些关于成长与变化的细腻笔触。</p>
+          </div>
+          <button class="save-btn" type="button">收藏</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="sec-kicker">FAQ</div>
+        <h2>关于校园青春观察的常见问答</h2>
+        <p>这些问题常出现在校园话题讨论中，我们尝试给出温和而清晰的回应。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">从校服侧面衣袖看到女生的小馒头，这样的描述合适吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>作为文学作品中的青春细节，它可以存在，但应避免猎奇化。描述的重点最好落在成长感受与自我约束上，而不是对身体的渲染。校园话题应当保持尺度与温度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">青春期的好奇心需要被批评吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不需要。青春期对身体变化产生好奇是自然现象，关键在于引导。家长和老师可以帮助少年理解什么是合适的观察，什么是不合适的议论，把好奇转化为尊重和自省。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">学校应该如何开展青春期教育？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以采用主题班会、心理课堂与日常沟通结合的方式，内容涵盖身体变化、隐私边界、同伴尊重与人际交往。教育语气宜平和具体，避免说教，让学生愿意提问。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如果同学拿类似话题开玩笑怎么办？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以礼貌而明确地表明立场，提醒对方不要拿同学的身体当谈资。如果玩笑已经造成困扰，可寻求班干部或老师的帮助。保持善意，也保持边界。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何写出有分寸的青春校园故事？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>把重点放在情绪、环境与成长变化上，用细节代替煽情。写书包、写走廊、写衣袖的褶皱，都能传达青春期的心事。克制反而更有力量。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / Join -->
+  <section id="join">
+    <div class="wrap">
+      <div class="cta-band reveal">
+        <div>
+          <h2>分享你的校园青春记忆</h2>
+          <p>每一段校园生活都有值得被记录的细节。从校服侧面衣袖看到女生的小馒头，或许只是你记忆里的一小格画面，但它连着整段青春。欢迎写下你的故事，或推荐值得讨论的校园话题。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-ghost" type="button" id="openJoin">投稿入口</button>
+          <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo"><span class="logo-dot" aria-hidden="true"></span>青柚校园</div>
+        <p>记录校园青春、成长记忆与青春期观察。我们相信，温和的记录和有分寸的表达，能让每段校园日常被更好地保存。</p>
+      </div>
+      <div>
+        <h4>栏目</h4>
+        <ul>
+          <li><a href="#intro">观察视角</a></li>
+          <li><a href="#story">成长记忆</a></li>
+          <li><a href="#cards">青春手记</a></li>
+          <li><a href="#topics">话题清单</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">投稿入口</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词</h4>
+        <p class="footer-kw">从校服侧面衣袖看到女生的小馒头<br>校园青春 · 青春期观察 · 成长故事 · 校园生活</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 青柚校园 · 校园青春成长记录</span>
+      <span>内容仅作校园青春话题交流与成长思考之用</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="joinModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="joinTitle">
+    <h3 id="joinTitle">校园故事投稿</h3>
+    <p>留下你的校园记忆标题与一句话简介，我们会整理后纳入话题清单。</p>
+    <input type="text" id="joinTitleInput" placeholder="故事标题，如：走廊尽头的校服衣袖" aria-label="故事标题">
+    <textarea id="joinText" rows="3" placeholder="一句话简介：那年秋天的校园记忆……" aria-label="故事简介"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" id="closeJoin">取消</button>
+      <button class="btn btn-primary" type="button" id="sendJoin">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---- Mobile nav ---- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* ---- Toast ---- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---- Likes ---- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var numEl = btn.querySelector('.like-num');
+      var heart = btn.querySelector('.heart');
+      numEl.textContent = liked ? base + 1 : base;
+      heart.textContent = liked ? '♥' : '♡';
+      showToast(liked ? '已点赞，感谢你的回应' : '已取消点赞');
+    });
+  });
+
+  /* ---- Save / 收藏 ---- */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏，可在话题清单中回看' : '已取消收藏');
+    });
+  });
+
+  /* ---- Card filter ---- */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      cards.forEach(function(card){
+        var show = (f === 'all') || (card.getAttribute('data-cat') === f);
+        card.style.display = show ? '' : 'none';
+      });
+      showToast('已筛选：' + chip.textContent);
+    });
+  });
+
+  /* ---- FAQ ---- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+          other.querySelector('.faq-a').style.maxHeight = null;
+        }
+      });
+      if(isOpen){
+        item.classList.remove('open');
+        q.setAttribute('aria-expanded','false');
+        a.style.maxHeight = null;
+      }else{
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* ---- Copy link ---- */
+  var copyBtn = document.getElementById('copyLink');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      function done(){ showToast('链接已复制，可以分享给同学了'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); done(); }
+        catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  }
+
+  /* ---- Join modal ---- */
+  var joinModal = document.getElementById('joinModal');
+  var openJoin = document.getElementById('openJoin');
+  var closeJoin = document.getElementById('closeJoin');
+  var sendJoin = document.getElementById('sendJoin');
+  function openModal(){
+    joinModal.classList.add('show');
+    joinModal.setAttribute('aria-hidden','false');
+    var input = document.getElementById('joinTitleInput');
+    if(input){ setTimeout(function(){ input.focus(); }, 60); }
+  }
+  function closeModal(){
+    joinModal.classList.remove('show');
+    joinModal.setAttribute('aria-hidden','true');
+  }
+  if(openJoin){ openJoin.addEventListener('click', openModal); }
+  if(closeJoin){ closeJoin.addEventListener('click', closeModal); }
+  if(joinModal){
+    joinModal.addEventListener('click', function(e){
+      if(e.target === joinModal){ closeModal(); }
+    });
+  }
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && joinModal && joinModal.classList.contains('show')){ closeModal(); }
+  });
+  if(sendJoin){
+    sendJoin.addEventListener('click', function(){
+      var t = document.getElementById('joinTitleInput').value.trim();
+      var d = document.getElementById('joinText').value.trim();
+      if(!t){ showToast('请先填写故事标题'); return; }
+      if(!d){ showToast('请再写一句简介'); return; }
+      closeModal();
+      document.getElementById('joinTitleInput').value = '';
+      document.getElementById('joinText').value = '';
+      showToast('投稿已记录，感谢分享你的校园记忆');
+    });
+  }
+
+  /* ---- Back to top ---- */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  /* ---- Reveal on scroll ---- */
+  var revealEls = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold:0.12 });
+    revealEls.forEach(function(el){ io.observe(el); });
+  }else{
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "青柚校园",
+      "url": "https://www.example.com/",
+      "description": "记录校园青春、成长记忆与青春期观察的品牌网站。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Brand",
+      "name": "青柚校园",
+      "slogan": "温和记录每一段校园青春",
+      "description": "围绕从校服侧面衣袖看到女生的小馒头等校园话题，提供青春成长观察与校园生活记录。",
+      "logo": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=200&q=80"
+    },
+    {
+      "@type": "Article",
+      "headline": "从校服侧面衣袖看到女生的小馒头：一段被阳光照亮的校园青春记忆",
+      "description": "从校园日常观察出发，记录青春期目光的分寸与成长自省，探讨校服、校园生活与青春记忆。",
+      "author": { "@type": "Organization", "name": "青柚校园" },
+      "publisher": { "@type": "Organization", "name": "青柚校园" },
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "inLanguage": "zh-CN",
+      "keywords": "从校服侧面衣袖看到女生的小馒头,校园青春,青春期,成长故事,校园生活"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "从校服侧面衣袖看到女生的小馒头，这样的描述合适吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "作为文学作品中的青春细节，它可以存在，但应避免猎奇化。描述的重点最好落在成长感受与自我约束上，而不是对身体的渲染。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "青春期的好奇心需要被批评吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不需要。青春期对身体变化产生好奇是自然现象，关键在于引导，把好奇转化为尊重和自省。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "学校应该如何开展青春期教育？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以采用主题班会、心理课堂与日常沟通结合的方式，内容涵盖身体变化、隐私边界、同伴尊重与人际交往。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
